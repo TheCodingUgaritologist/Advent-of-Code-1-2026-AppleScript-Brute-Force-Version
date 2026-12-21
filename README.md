@@ -1,0 +1,1 @@
+Another (and much worse!) algorithm for the AoC 1 2026 problem (find the three highest numbers in the active MS Word window, and multiply them), again in AppleScript, but now brute-forcing it with dual loops, which takes ages :-) .
